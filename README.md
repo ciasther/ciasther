@@ -22,17 +22,17 @@ Memory   : PostgreSQL / Redis / MinIO / SQL
 Disk     : Docker / Compose / GitHub Actions / CI/CD
 Network  : Tailscale / Headscale / mTLS
 AI       : Codex / Claude Code / multi-agent workflows
-Uptime   : 37 years, 1 months, 9 days  [since 25.10.1989]
+Uptime   : 37 years, 1 months, 10 days  [since 25.10.1989]
 
 ciasther@github.stats
 ──────────────────────────────────────────────────────────────────
 Repos    : 37 total  (2 public / 35 private)
-Code     : 2,375,754 SLOC  (33 owned non-fork repos)
-Commits  : 7d 454 | 30d 1,636 | 365d 5,221 | life 5,221
-Added    : 7d +253,258 | 30d +1,317,503 | 365d +9,185,293 | life +9,185,293
-Deleted  : 7d -26,662 | 30d -181,674 | 365d -3,744,127 | life -3,744,127
-Net      : 7d +226,596 | 30d +1,135,829 | 365d +5,441,166 | life +5,441,166
-Updated  : 2026-12-04 06:59 CET
+Code     : 2,384,742 SLOC  (33 owned non-fork repos)
+Commits  : 7d 433 | 30d 1,613 | 365d 5,256 | life 5,256
+Added    : 7d +252,439 | 30d +1,256,787 | 365d +9,199,345 | life +9,199,345
+Deleted  : 7d -29,227 | 30d -175,390 | 365d -3,748,514 | life -3,748,514
+Net      : 7d +223,212 | 30d +1,081,397 | 365d +5,450,831 | life +5,450,831
+Updated  : 2026-12-05 15:26 CET
 
 ● ● ● ● ● ● ● ●</code></pre></td>
 </tr>
