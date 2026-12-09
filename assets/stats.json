@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-07T17:07:13.514614Z",
+  "updated_at": "2026-12-09T19:02:31.222977Z",
   "repos_total": 38,
   "repos_public": 3,
   "repos_private": 35,
   "code_repositories": 33,
-  "current_sloc": 2403766,
+  "current_sloc": 2405690,
   "commits": {
-    "week": 380,
-    "month": 1552,
-    "year": 5321,
-    "lifetime": 5321
+    "week": 222,
+    "month": 1525,
+    "year": 5347,
+    "lifetime": 5347
   },
   "additions": {
-    "week": 142621,
-    "month": 1203872,
-    "year": 9887596,
-    "lifetime": 9887596
+    "week": 72593,
+    "month": 1165210,
+    "year": 9234738,
+    "lifetime": 9234738
   },
   "deletions": {
-    "week": 29093,
-    "month": 168577,
-    "year": 4382934,
-    "lifetime": 4382934
+    "week": 16407,
+    "month": 166217,
+    "year": 3758155,
+    "lifetime": 3758155
   }
 }
